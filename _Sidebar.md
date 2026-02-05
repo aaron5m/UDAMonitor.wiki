@@ -2,7 +2,7 @@
 
 ---
 
-Installation and Usage
+[Installation and Usage](https://github.com/aaron5m/UDAMonitor/wiki/Installation-and-Usage)
 
 ---
 
