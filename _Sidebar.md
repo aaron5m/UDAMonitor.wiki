@@ -6,6 +6,10 @@ Installation and Usage
 
 ---
 
+[Git ASCII Commit History](https://github.com/aaron5m/UDAMonitor/wiki/Git-ASCII-Commit-History)
+
+---
+
 Project History
 * [05 Feb 2026](https://github.com/aaron5m/UDAMonitor/wiki/05-Feb-2026)
 * [04 Feb 2026](https://github.com/aaron5m/UDAMonitor/wiki/04-Feb-2026)
