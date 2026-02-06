@@ -6,7 +6,7 @@
 
 ---
  
-[Cloud EC2 Instance Example](https://github.com/aaron5m/UDAMonitor/wiki/EC2-Instance-Example)
+[Cloud EC2 Instance Example](https://github.com/aaron5m/UDAMonitor/wiki/EC2-Instance-Example)  
 [Design Decisions](https://github.com/aaron5m/UDAMonitor/wiki/Design-Decisions)  
 [DevOps Rationale](https://github.com/aaron5m/UDAMonitor/wiki/DevOps-Rationale)  
 [Git ASCII Commit History](https://github.com/aaron5m/UDAMonitor/wiki/Git-ASCII-Commit-History) 
