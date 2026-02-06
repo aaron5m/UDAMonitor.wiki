@@ -7,7 +7,8 @@
 ---
 
 [Git ASCII Commit History](https://github.com/aaron5m/UDAMonitor/wiki/Git-ASCII-Commit-History)  
-[Design Decisions](https://github.com/aaron5m/UDAMonitor/wiki/Design-Decisions)
+[Design Decisions](https://github.com/aaron5m/UDAMonitor/wiki/Design-Decisions)  
+[DevOps Rationale](https://github.com/aaron5m/UDAMonitor/wiki/DevOps-Rationale)
 
 ---
 
