@@ -5,10 +5,10 @@
 [Installation and Usage](https://github.com/aaron5m/UDAMonitor/wiki/Installation-and-Usage)
 
 ---
-
-[Git ASCII Commit History](https://github.com/aaron5m/UDAMonitor/wiki/Git-ASCII-Commit-History)  
+ 
 [Design Decisions](https://github.com/aaron5m/UDAMonitor/wiki/Design-Decisions)  
-[DevOps Rationale](https://github.com/aaron5m/UDAMonitor/wiki/DevOps-Rationale)
+[DevOps Rationale](https://github.com/aaron5m/UDAMonitor/wiki/DevOps-Rationale)  
+[Git ASCII Commit History](https://github.com/aaron5m/UDAMonitor/wiki/Git-ASCII-Commit-History) 
 
 ---
 
