@@ -56,6 +56,14 @@ bin/stop_monitor.sh
 
 This safely removes only cron jobs managed by UDAMonitor.
 
+## 6. Watching UDAMonitor
+
+You can see the five most recent log entries for your websites from the console
+
+```
+bin/watch_monitor.sh
+```
+
 ---
 
 ## Why this design
