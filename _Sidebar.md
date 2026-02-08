@@ -14,6 +14,7 @@
 ---
 
 Project History
+* [09 Feb 2026 - logger](https://github.com/aaron5m/UDAMonitor/wiki/09-Feb-2026)
 * [05 Feb 2026](https://github.com/aaron5m/UDAMonitor/wiki/05-Feb-2026)
 * [04 Feb 2026](https://github.com/aaron5m/UDAMonitor/wiki/04-Feb-2026)
 * [03 Feb 2026](https://github.com/aaron5m/UDAMonitor/wiki/03-Feb-2026)
